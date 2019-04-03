@@ -29,9 +29,25 @@ A class without body
 ```kotlin
 class HelloKotlin
 ```
+### Constructor
+A constructor is a concise way to initialize class properties.
+
+It is a special member function that is called when an object is instantiated (created). However, how they work in Kotlin is slightly different.
+* Primary constructor - concise way to initialize a class
+* Secondary constructor - allows you to put additional initialization logic
 A class with primary constructor
+
 ```kotlin
-class HelloKotlin{
+class HelloKotlin constructor (String printMessage){
 //...
 }
 ```
+but we can omit constructor key word if constructor does not have any modifiers. 
+```kotlin 
+class HelloKotlin (val printMessage: String, var numberOfProgram: Int){
+//...
+}
+```
+### Initializer Block
+
+ 
